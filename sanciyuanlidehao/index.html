@@ -1,0 +1,822 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>三次元_三次元生活美学_三次元品牌社区</title>
+<meta name="description" content="三次元是一个专注真实生活美学的品牌社区，分享三次元日常、手作器物、城市漫游与人物故事，提供探索真实生活方式的可靠内容与活动。">
+<meta name="keywords" content="三次元,三次元生活美学,三次元品牌社区,真实生活,手作器物,城市漫游">
+<meta property="og:title" content="三次元 | 真实生活美学的品牌社区">
+<meta property="og:description" content="三次元专注真实生活美学，分享日常器物、城市漫游与人物故事，链接每一个愿意认真生活的人。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "三次元",
+  "description": "三次元品牌社区，关注真实生活美学，涵盖手作器物、城市漫游、人物访谈与线下活动。",
+  "url": "https://sanciyuan.example.com/",
+  "logo": "https://sanchuanyuan.example.com/logo.svg",
+  "sameAs": []
+}
+</script>
+<style>
+:root{
+  --brand:#3d5a80;
+  --brand-2:#5d7fa3;
+  --brand-soft:#eef3f8;
+  --accent:#c9744c;
+  --ink:#1f2a36;
+  --ink-2:#465463;
+  --line:#dbe4ec;
+  --paper:#fbfcfd;
+  --radius:14px;
+  --shadow:0 8px 28px rgba(31,42,54,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.8;
+  font-size:clamp(15px,.95rem + .2vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+::selection{background:var(--brand);color:#fff}
+h1,h2,h3{line-height:1.35;color:var(--ink);margin:0 0 .5em}
+h1{font-size:clamp(1.7rem,1.2rem + 2.4vw,2.9rem);letter-spacing:.02em}
+h2{font-size:clamp(1.35rem,1.1rem + 1.1vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1rem + .35vw,1.25rem)}
+p{margin:0 0 1em}
+.container{width:min(1180px,92%);margin-inline:auto}
+.section{padding:clamp(48px,6vw,86px) 0}
+.section-head{max-width:760px;margin-bottom:clamp(26px,3vw,44px)}
+.eyebrow{display:inline-block;font-size:.78rem;letter-spacing:.22em;color:var(--accent);font-weight:700;text-transform:uppercase;margin-bottom:.6em}
+.lead{color:var(--ink-2);font-size:1.04em}
+
+/* 顶栏 */
+.topbar{position:sticky;top:0;z-index:50;background:rgba(251,252,253,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.28rem;color:var(--brand);letter-spacing:.04em}
+.logo:hover{text-decoration:none;color:var(--ink)}
+.logo-mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--brand-2));display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;flex:0 0 auto}
+.nav-links{display:flex;align-items:center;gap:4px;list-style:none;margin:0;padding:0}
+.nav-links a{display:block;padding:8px 12px;border-radius:10px;color:var(--ink-2);font-size:.94rem;font-weight:600}
+.nav-links a:hover,.nav-links a:focus{background:var(--brand-soft);color:var(--brand);text-decoration:none}
+.nav-links a.active{background:var(--brand);color:#fff}
+.nav-tools{display:flex;align-items:center;gap:8px}
+.icon-btn{border:1px solid var(--line);background:#fff;border-radius:10px;width:40px;height:40px;cursor:pointer;display:grid;place-items:center;font-size:1rem;color:var(--ink-2);transition:.2s}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.menu-toggle{display:none}
+
+/* 搜索 */
+.search-panel{display:none;padding:0 0 14px}
+.search-panel.open{display:block}
+.search-form{display:flex;gap:8px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:6px}
+.search-form input{flex:1;border:0;padding:10px 12px;font:inherit;background:transparent;color:var(--ink)}
+.search-form input:focus{outline:none}
+.search-form button{border:0;background:var(--brand);color:#fff;font:inherit;font-weight:600;padding:10px 20px;border-radius:9px;cursor:pointer}
+.search-form button:hover{background:#324a6b}
+.search-hint{margin:10px 2px 0;font-size:.86rem;color:var(--ink-2)}
+
+/* Hero */
+.hero{background:linear-gradient(180deg,var(--brand-soft) 0%,var(--paper) 100%);padding:clamp(40px,5vw,72px) 0 clamp(32px,4vw,56px);border-bottom:1px solid var(--line)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1 span{color:var(--brand)}
+.hero p{color:var(--ink-2);max-width:52ch}
+.hero-tags{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 24px;padding:0;list-style:none}
+.hero-tags li{font-size:.84rem;color:var(--brand);background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px 13px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:12px 24px;border-radius:11px;font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:.2s;font-family:inherit}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:#324a6b;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand-2);text-decoration:none;transform:translateY(-2px)}
+.hero-figure{position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-caption{position:absolute;left:14px;bottom:14px;background:rgba(31,42,54,.78);color:#fff;font-size:.8rem;padding:7px 14px;border-radius:999px}
+
+/* 数据条 */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;padding:26px 0}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;text-align:center}
+.stat strong{display:block;font-size:clamp(1.4rem,1.1rem + 1vw,2rem);color:var(--brand);font-variant-numeric:tabular-nums}
+.stat span{font-size:.85rem;color:var(--ink-2)}
+
+/* 卡片网格 */
+.grid{display:grid;gap:clamp(16px,2vw,24px)}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:.25s;display:flex;flex-direction:column}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand-2)}
+.card img{aspect-ratio:16/10;object-fit:cover}
+.card-body{padding:20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card-body h3{margin:0}
+.card-body p{font-size:.92rem;color:var(--ink-2);margin:0;flex:1}
+.tag{display:inline-block;font-size:.74rem;font-weight:700;letter-spacing:.06em;color:var(--accent);background:#fdf1ea;border-radius:6px;padding:3px 9px;align-self:flex-start}
+.card-meta{font-size:.8rem;color:#6b7a8a;display:flex;justify-content:space-between;align-items:center;gap:10px}
+
+/* 筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 16px;font:inherit;font-size:.88rem;color:var(--ink-2);cursor:pointer;transition:.2s}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty-note{display:none;padding:28px;text-align:center;color:var(--ink-2);border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* 人物/访谈 */
+.article-card{display:grid;grid-template-columns:180px 1fr;gap:0;background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.article-card img{height:100%;object-fit:cover;min-height:190px}
+.article-inner{padding:22px 24px}
+.article-inner h3{margin:6px 0}
+.article-inner p{font-size:.93rem;color:var(--ink-2)}
+.react-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:14px}
+.react{border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 14px;font:inherit;font-size:.84rem;color:var(--ink-2);cursor:pointer;display:inline-flex;gap:7px;align-items:center;transition:.2s}
+.react:hover{border-color:var(--brand-2);color:var(--brand)}
+.react.liked{border-color:var(--accent);color:var(--accent);background:#fdf1ea}
+.react.saved{border-color:var(--brand);color:var(--brand);background:var(--brand-soft)}
+.more-btn{border:0;background:none;color:var(--brand);font:inherit;font-weight:600;font-size:.88rem;cursor:pointer;padding:4px 0}
+.more-btn:hover{text-decoration:underline}
+.more-content{display:none;margin-top:12px;padding-top:12px;border-top:1px dashed var(--line);font-size:.9rem;color:var(--ink-2)}
+.more-content.open{display:block}
+
+/* FAQ */
+.faq{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.faq + .faq{margin-top:10px}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:18px 22px;font:inherit;font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:16px;align-items:center}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .plus{color:var(--brand);font-size:1.2rem;transition:.2s;flex:0 0 auto}
+.faq-q[aria-expanded="true"] .plus{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 22px 20px;color:var(--ink-2);font-size:.93rem}
+.faq-a.open{display:block}
+
+/* 订阅/活动 */
+.cta{background:linear-gradient(135deg,var(--brand) 0%,#2c4160 100%);color:#fff;border-radius:20px;padding:clamp(28px,4vw,52px);display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:center}
+.cta h2{color:#fff}
+.cta p{color:#dbe6f1}
+.sub-form{display:flex;gap:8px;flex-wrap:wrap}
+.sub-form input{flex:1;min-width:180px;border:0;border-radius:10px;padding:13px 15px;font:inherit}
+.sub-form input:focus{outline:3px solid var(--accent)}
+.sub-form button{border:0;background:var(--accent);color:#fff;font:inherit;font-weight:700;padding:13px 26px;border-radius:10px;cursor:pointer}
+.sub-form button:hover{background:#b4643f}
+.toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:12px 22px;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:200}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 页脚 */
+footer{background:#16202b;color:#b9c6d3;padding:clamp(40px,5vw,64px) 0 24px;margin-top:clamp(40px,5vw,72px)}
+footer h3{color:#fff;font-size:1rem}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:28px}
+.foot-grid ul{list-style:none;margin:0;padding:0;font-size:.9rem}
+.foot-grid li{margin-bottom:8px}
+footer a{color:#b9c6d3}
+footer a:hover{color:#fff}
+.foot-bottom{border-top:1px solid #2a3745;margin-top:32px;padding-top:18px;font-size:.82rem;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;color:#8fa0b1}
+.back-top{position:fixed;right:20px;bottom:20px;width:46px;height:46px;border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:100}
+.back-top.show{opacity:1;pointer-events:auto}
+
+/* 图片懒加载占位 */
+.lazy-bg{background:linear-gradient(100deg,#e6edf4,#f2f6fa,#e6edf4);background-size:200% 100%;animation:sh 1.4s linear infinite}
+@keyframes sh{0%{background-position:200% 0}100%{background-position:-200% 0}}
+
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-wrap{flex-wrap:wrap}
+  .menu-toggle{display:grid}
+  .nav-links{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;padding:10px 4%;gap:2px;display:none;box-shadow:var(--shadow)}
+  .nav-links.open{display:flex}
+  .nav-links a{padding:12px 14px}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .article-card{grid-template-columns:1fr}
+  .article-card img{height:200px;min-height:0}
+  .stats{grid-template-columns:1fr 1fr;gap:10px}
+  .foot-grid{grid-template-columns:1fr;gap:20px}
+  .back-top{right:14px;bottom:14px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="container">
+    <div class="nav-wrap">
+      <a href="#top" class="logo" aria-label="三次元首页">
+        <span class="logo-mark" aria-hidden="true">三</span>
+        三次元
+      </a>
+      <nav aria-label="主导航">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#top" class="active">首页</a></li>
+          <li><a href="#story">品牌故事</a></li>
+          <li><a href="#craft">器物手作</a></li>
+          <li><a href="#city">城市漫游</a></li>
+          <li><a href="#people">人物访谈</a></li>
+          <li><a href="#events">活动日历</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </nav>
+      <div class="nav-tools">
+        <button class="icon-btn" id="searchToggle" aria-label="展开搜索" aria-expanded="false">⌕</button>
+        <button class="icon-btn menu-toggle" id="menuToggle" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+      </div>
+    </div>
+    <div class="search-panel" id="searchPanel">
+      <form class="search-form" id="searchForm" role="search">
+        <input type="search" id="searchInput" placeholder="搜索三次元内容：手作器物、城市漫游、人物访谈…" aria-label="站内搜索">
+        <button type="submit">搜索</button>
+      </form>
+      <p class="search-hint" id="searchHint">输入关键词后点击搜索，将在本页内容卡片中即时筛选。</p>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">真实生活美学社区</span>
+        <h1>三次元里的<span>好生活</span>，值得被认真记录</h1>
+        <p class="lead">三次元不是虚拟滤镜下的世界，而是手指触碰到的陶土温度、清晨街角的面包香、以及陌生人之间一次坦率的对话。我们以长期主义的姿态，记录真实生活里的器物、城市与人物，帮助每一位读者在日常中找回具体的质感。</p>
+        <ul class="hero-tags">
+          <li>手作器物</li>
+          <li>城市漫游</li>
+          <li>人物访谈</li>
+          <li>线下沙龙</li>
+          <li>慢生活提案</li>
+        </ul>
+        <div class="hero-actions">
+          <a href="#craft" class="btn btn-primary">走进三次元内容</a>
+          <a href="#events" class="btn btn-ghost">查看近期活动</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1493106819501-66d381c466f1?auto=format&fit=crop&w=1200&q=70" width="1200" height="900" alt="三次元生活场景：陶艺工作室里正在拉坯的手">
+        <figcaption class="hero-caption">三次元 · 手作器物记录</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 数据 -->
+  <div class="container">
+    <div class="stats" aria-label="三次元社区数据概览">
+      <div class="stat"><strong>128</strong><span>已记录手作器物</span></div>
+      <div class="stat"><strong>46</strong><span>深度人物访谈</span></div>
+      <div class="stat"><strong>23</strong><span>城市漫游路线</span></div>
+      <div class="stat"><strong>9,600+</strong><span>三次元生活读者</span></div>
+    </div>
+  </div>
+
+  <!-- 品牌故事 -->
+  <section class="section" id="story">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">品牌故事</span>
+        <h2>为什么我们坚持“三次元”这个词</h2>
+        <p class="lead">关于三次元，我们有自己的理解：它既是一个空间概念，也是一种生活态度。它提醒人们，真正的满足往往来自身边的具体事物，而非屏幕里无限滚动的想象。</p>
+      </div>
+      <div class="grid grid-2">
+        <div>
+          <p>三次元最初是一群设计、陶艺与城市研究者的自留地。我们厌倦了被算法投喂的“理想生活”，决定把镜头和笔尖转向那些真实发生的事：一只被用了十年的陶杯、一条下雨天会积水的巷子、一位在老城区坚持手写招牌的师傅。三次元的内容，从来不追求完美构图，只追求不回避真实的细节。</p>
+          <p>我们相信，真实并不等于粗糙。恰恰相反，三次元里的生活需要更多耐心：等窑火冷却，等面团发酵，等一次对话真正展开。于是三次元把“慢”设为默认节奏，把“具体”当作写作标准——每篇器物记录会写清釉色与重量，每篇城市漫游会标明台阶数量与最佳光线时段，每篇人物访谈都会保留对方的原话与停顿。</p>
+          <p>三次元的读者来自不同城市，却共享同一种期待：在虚拟比例表面前，留出一点时间给真实的手感、真实的声音、真实的相遇。我们把这个期待写进品牌宣言，也写进每一次线下沙龙的组织方式里。</p>
+        </div>
+        <ul class="hero-tags" style="flex-direction:column;align-items:flex-start;gap:12px;margin-top:0">
+          <li style="padding:10px 16px;font-size:.9rem;color:var(--ink-2)"><strong style="color:var(--brand)">真实记录</strong> — 不修饰文字与图像，保留器物与人的自然状态。</li>
+          <li style="padding:10px 16px;font-size:.9rem;color:var(--ink-2)"><strong style="color:var(--brand)">长期主义</strong> — 一件器物可以跟三年，一条路线可以走五次。</li>
+          <li style="padding:10px 16px;font-size:.9rem;color:var(--ink-2)"><strong style="color:var(--brand)">具体可感</strong> — 所有内容都指向可以触摸、可以验证的细节。</li>
+          <li style="padding:10px 16px;font-size:.9rem;color:var(--ink-2)"><strong style="color:var(--brand)">开放共创</strong> — 三次元欢迎读者投稿，也欢迎线下见面。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 器物手作（可筛选） -->
+  <section class="section" id="craft" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">器物手作</span>
+        <h2>三次元器物库：被日常使用的五感证据</h2>
+        <p class="lead">每件器物的价值，不在陈列柜里，而在被使用的瞬间。以下内容按类别筛选，点击标签查看对应的三次元记录。</p>
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="tablist" aria-label="器物分类筛选">
+        <button class="chip active" data-filter="all" role="tab" aria-selected="true">全部</button>
+        <button class="chip" data-filter="ceramic" role="tab" aria-selected="false">陶与瓷</button>
+        <button class="chip" data-filter="wood" role="tab" aria-selected="false">木与竹</button>
+        <button class="chip" data-filter="textile" role="tab" aria-selected="false">布与线</button>
+        <button class="chip" data-filter="metal" role="tab" aria-selected="false">金属与玻璃</button>
+      </div>
+
+      <div class="grid grid-3" id="craftGrid">
+        <article class="card" data-cat="ceramic" data-keywords="陶杯 粗陶 釉色 手作">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?auto=format&fit=crop&w=800&q=70" alt="三次元器物记录：粗陶手作茶杯的侧光照片">
+          <div class="card-body">
+            <span class="tag">陶与瓷</span>
+            <h3>用了七年的粗陶杯</h3>
+            <p>杯口有一道不经意的釉痕，杯壁带着细微砂感。这件三次元日常器物记录，从泥料配比写到握持手感，完整呈现了一只杯子被使用七年的变化。</p>
+            <div class="card-meta"><span>器物档案 · 2026/11</span><span>阅读 8 分钟</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="wood" data-keywords="木勺 榉木 打磨 手作">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1500942805609-f3b5b4a9d4b0?auto=format&fit=crop&w=800&q=70" alt="三次元手作记录：木工台上打磨到一半的榉木勺">
+          <div class="card-body">
+            <span class="tag">木与竹</span>
+            <h3>一把榉木勺的四道工序</h3>
+            <p>从毛坯到上油，四次打磨之间需要静置等待。三次元记录了这把木勺的工艺细节，也记录了制作者关于“节奏”的一段话。</p>
+            <div class="card-meta"><span>器物档案 · 2026/10</span><span>阅读 6 分钟</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="textile" data-keywords="布巾 麻 织 染">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1590736969955-71cc94901144?auto=format&fit=crop&w=800&q=70" alt="三次元织物记录：晾晒中的手织亚麻布巾">
+          <div class="card-body">
+            <span class="tag">布与线</span>
+            <h3>一条亚麻布巾的夏天</h3>
+            <p>植物染色后的亚麻布巾会随使用慢慢变色。三次元跟拍了这条布巾从织机到厨房的三个星期，写下了它的吸水性与晾干速度。</p>
+            <div class="card-meta"><span>器物档案 · 2026/09</span><span>阅读 5 分钟</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="metal" data-keywords="玻璃 吹制 灯罩 透明">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=800&q=70" alt="三次元玻璃器记录：手工吹制玻璃灯罩在暗处的透光效果">
+          <div class="card-body">
+            <span class="tag">金属与玻璃</span>
+            <h3>吹制玻璃灯罩的光影实验</h3>
+            <p>同一只灯罩在不同高度会产生完全不同的光斑。三次元在六个时间段拍摄记录，附上灯罩直径与壁厚的实际测量数据。</p>
+            <div class="card-meta"><span>器物档案 · 2026/08</span><span>阅读 7 分钟</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="ceramic" data-keywords="瓷碗 素瓷 釉下 器物">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1610701596007-11502861dcfa?auto=format&fit=crop&w=800&q=70" alt="三次元素瓷记录：釉下彩瓷碗的碗沿与内壁细节">
+          <div class="card-body">
+            <span class="tag">陶与瓷</span>
+            <h3>素瓷碗的釉下细节</h3>
+            <p>釉下彩的优势在于不会磨损，但烧成温度更难控制。三次元记录了这只瓷碗从素坯到出窑的完整过程，包含两处开片观察。</p>
+            <div class="card-meta"><span>器物档案 · 2026/07</span><span>阅读 6 分钟</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="wood" data-keywords="竹编 茶盘 编织 手艺">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1581783898377-1c85bf937427?auto=format&fit=crop&w=800&q=70" alt="三次元竹编记录：手艺人编织竹茶盘的半成品">
+          <div class="card-body">
+            <span class="tag">木与竹</span>
+            <h3>竹编茶盘的密度设定</h3>
+            <p>编距过密会积水，过疏则承托不稳。三次元请来三位手艺人分别给出编距方案，并在同一张桌上对比使用感受。</p>
+            <div class="card-meta"><span>器物档案 · 2026/06</span><span>阅读 8 分钟</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">没有找到匹配的三次元器物记录，请尝试其他关键词或切换分类。</p>
+    </div>
+  </section>
+
+  <!-- 城市漫游 -->
+  <section class="section" id="city">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">城市漫游</span>
+        <h2>三次元城市漫游：用脚步校准一座城</h2>
+        <p class="lead">我们不做景点清单，只提供可以走完的路线。每条三次元漫游路线都标注了步行时长、体力消耗与最佳出发时间，适合一个人或两三个人同行。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=800&q=70" alt="三次元城市漫游：清晨老街巷口的石板路与骑楼">
+          <div class="card-body">
+            <span class="tag">老城线</span>
+            <h3>清晨六点的石板路</h3>
+            <p>全程 3.2 公里，经过七处旧招牌与两家刚开门的豆浆铺。路线避开了主街，沿途台阶较多，建议穿软底鞋。三次元建议在日出后四十分钟出发。</p>
+            <div class="card-meta"><span>步行约 75 分钟</span><span>体力中等</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=800&q=70" alt="三次元城市漫游：河岸边黄昏时分的步道与桥梁">
+          <div class="card-body">
+            <span class="tag">滨水线</span>
+            <h3>河岸步道的黄昏练习</h3>
+            <p>全程 4.5 公里，地势平坦。沿途有四处可坐下的长椅，适合阅读与观察水面。三次元提示：傍晚水面反光强，注意护眼。</p>
+            <div class="card-meta"><span>步行约 90 分钟</span><span>体力轻松</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=800&q=70" alt="三次元城市漫游：老工业区改造后的红砖厂房与绿植">
+          <div class="card-body">
+            <span class="tag">工业遗址线</span>
+            <h3>红砖厂房的三小时</h3>
+            <p>路线串联三处保留完整的车间立面与一处旧铁轨。三次元建议留出时间在树荫下休息，因为这段路在午后日晒较强。</p>
+            <div class="card-meta"><span>步行约 120 分钟</span><span>体力偏高</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 人物访谈 -->
+  <section class="section" id="people" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">人物访谈</span>
+        <h2>三次元人物：把一件事做久的人</h2>
+        <p class="lead">他们不一定是行业名人，却都在同一件事上投入了很长时间。以下为三次元近期人物访谈节选，支持点赞、收藏与展开阅读。</p>
+      </div>
+
+      <div class="grid" style="grid-template-columns:1fr">
+        <article class="article-card" data-article="1">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=600&q=70" alt="三次元人物访谈：陶艺工作者在工作台前整理素坯">
+          <div class="article-inner">
+            <span class="tag">陶艺</span>
+            <h3>“窑火不会骗人，你偷的懒它都记得。”</h3>
+            <p>林姓陶艺工作者，在城郊的工作室做了十四年器物。三次元在春季拜访时，她正为一批粗陶杯做素坯修整。她说自己已经很少追求“完美”，更在意杯子能不能被一只手稳稳握住。</p>
+            <div class="more-content" id="more-1">
+              <p>访谈中她提到，三次元记录器物时最打动她的，是有人会认真写“这只杯子的重心偏左一点点”。在她看来，这种具体到毫米的描述，比任何赞美的形容词都更有分量。她还分享了一个习惯：每一批器物出窑后，都会先自己使用两周，再决定是否对外交付。</p>
+              <p>关于新人入行，她的建议只有一条——先做够两百件不打算卖的作品，再去谈风格。</p>
+            </div>
+            <button class="more-btn" data-more="more-1" aria-expanded="false">展开全文 ▾</button>
+            <div class="react-row">
+              <button class="react like-btn" data-likes="126" aria-label="点赞这篇三次元访谈"><span aria-hidden="true">♥</span> 点赞 <span class="like-count">126</span></button>
+              <button class="react save-btn" aria-label="收藏这篇三次元访谈"><span aria-hidden="true">★</span> <span class="save-text">收藏</span></button>
+              <button class="react copy-btn" data-copy="https://sanchuanyuan.example.com/people/1">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-article="2">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=600&q=70" alt="三次元人物访谈：城市研究者手持笔记本在老街区记录">
+          <div class="article-inner">
+            <span class="tag">城市研究</span>
+            <h3>“一座城的性格，藏在它最不显眼的转角。”</h3>
+            <p>周姓城市研究者，连续六年记录同一片老城区的店铺更替。他的笔记本里没有宏大结论，只有逐月的门牌号与招牌颜色变化。三次元跟随他走了一次他称之为“最平常”的路线。</p>
+            <div class="more-content" id="more-2">
+              <p>他告诉三次元，自己判断一个街区是否“有生命力”，看三点：早上七点是否有人扫地，中午是否有本地人排队，晚上是否有店主坐在门口。这三点与商铺租金无关，却与生活密度有关。</p>
+              <p>他还在筹备一本只印三百册的小册子，内容是他六年来拍下的门牌与手写招牌。三次元将同步收录其中部分记录。</p>
+            </div>
+            <button class="more-btn" data-more="more-2" aria-expanded="false">展开全文 ▾</button>
+            <div class="react-row">
+              <button class="react like-btn" data-likes="88" aria-label="点赞这篇三次元访谈"><span aria-hidden="true">♥</span> 点赞 <span class="like-count">88</span></button>
+              <button class="react save-btn" aria-label="收藏这篇三次元访谈"><span aria-hidden="true">★</span> <span class="save-text">收藏</span></button>
+              <button class="react copy-btn" data-copy="https://sanchuanyuan.example.com/people/2">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-article="3">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=600&q=70" alt="三次元人物访谈：手作皮鞋制作者在工位缝制鞋底">
+          <div class="article-inner">
+            <span class="tag">手作皮鞋</span>
+            <h3>“一双鞋可以修三次，这是我的底线。”</h3>
+            <p>陈姓手作皮鞋制作者，坚持使用可更换鞋底结构。他的客户大多会寄回旧鞋维修，而不是买新的。三次元记录了他工作台上那排已经用了十年的木楦。</p>
+            <div class="more-content" id="more-3">
+              <p>他说，三次元这类记录对他的意义，在于把“可维修性”从技术问题变成了生活选择。他希望更多人知道，一双鞋的寿命往往取决于鞋底而不是鞋面，因此他把大量时间花在鞋底结构上。</p>
+              <p>目前他每月只接八双定制订单，其余时间用于教两位学徒。他认为传下去比卖得多更重要。</p>
+            </div>
+            <button class="more-btn" data-more="more-3" aria-expanded="false">展开全文 ▾</button>
+            <div class="react-row">
+              <button class="react like-btn" data-likes="204" aria-label="点赞这篇三次元访谈"><span aria-hidden="true">♥</span> 点赞 <span class="like-count">204</span></button>
+              <button class="react save-btn" aria-label="收藏这篇三次元访谈"><span aria-hidden="true">★</span> <span class="save-text">收藏</span></button>
+              <button class="react copy-btn" data-copy="https://sanchuanyuan.example.com/people/3">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 活动日历 -->
+  <section class="section" id="events">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">活动日历</span>
+        <h2>三次元近期线下活动</h2>
+        <p class="lead">线下见面是三次元很重要的一部分。以下为 2026 年 12 月至 2027 年 1 月的活动安排，名额有限，报名前请确认时间。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=800&q=70" alt="三次元线下活动：参与者围坐在长桌前进行拉坯实践">
+          <div class="card-body">
+            <span class="tag">12月13日</span>
+            <h3>三次元陶艺体验工作坊</h3>
+            <p>时长三小时，包含泥料介绍、拉坯实践与素坯修整。活动提供全部工具与围裙，成品由工作室统一烧制后寄出。适合零基础参与者，每场限十二人。</p>
+            <div class="card-meta"><span>城市工作室 · 14:00–17:00</span><span>¥280 / 人</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=800&q=70" alt="三次元线下活动：书店内围坐交流的城市漫游分享会">
+          <div class="card-body">
+            <span class="tag">12月27日</span>
+            <h3>三次元城市漫游影像分享会</h3>
+            <p>本场分享会围绕 2026 年三条城市漫游路线展开，由记录者现场讲述拍摄时的时间、光线与路线调整。活动设自由提问环节，并附赠纸质路线卡。</p>
+            <div class="card-meta"><span>城中书店二层 · 19:30–21:00</span><span>免费预约</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1489533119213-66a5cd877091?auto=format&fit=crop&w=800&q=70" alt="三次元线下活动：旧物修理主题沙龙中展示的木工工具">
+          <div class="card-body">
+            <span class="tag">1月10日</span>
+            <h3>三次元旧物修理沙龙</h3>
+            <p>邀请木工与皮具修理者现场演示常见修补方式，参与者可带来一件待修的小物。活动重点不是修复结果，而是学习判断“值不值得修”。</p>
+            <div class="card-meta"><span>共享工坊 · 13:30–16:30</span><span>¥120 / 人</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=800&q=70" alt="三次元线下活动：参与者使用笔记本记录日常观察的桌面场景">
+          <div class="card-body">
+            <span class="tag">1月24日</span>
+            <h3>三次元日常观察写作营</h3>
+            <p>一天的写作练习：上午进行街区观察，下午完成一篇不少于八百字的现场记录。三次元编辑会在现场给予反馈，优秀作品将收录于三次元专题。</p>
+            <div class="card-meta"><span>社区文化空间 · 10:00–17:00</span><span>¥200 / 人</span></div>
+          </div>
+        </article>
+      </div>
+
+      <div class="cta" style="margin-top:clamp(32px,4vw,56px)" id="subscribe">
+        <div>
+          <h2>订阅三次元周报</h2>
+          <p>每周一封邮件，包含本周新增的器物记录、一条城市漫游路线与一位人物访谈。不做促销，不转发广告，只把三次元的真实记录送到你的收件箱。</p>
+        </div>
+        <form class="sub-form" id="subForm">
+          <input type="email" id="subEmail" placeholder="你的邮箱地址" aria-label="订阅邮箱" required>
+          <button type="submit">订阅</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container" style="max-width:900px">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于三次元的常见疑问</h2>
+        <p class="lead">点击问题即可展开答案。如果仍有疑问，可通过页脚邮箱联系我们。</p>
+      </div>
+
+      <div class="faq">
+        <button class="faq-q" aria-expanded="false">三次元的内容是原创的吗？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a">是的。三次元所有器物记录、城市漫游与人物访谈均由编辑团队或签约作者实地采访并撰写，图片除特别标注外均为现场拍摄。我们会在文末标注作者与拍摄时间。</div>
+      </div>
+      <div class="faq">
+        <button class="faq-q" aria-expanded="false">如何向三次元投稿？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a">欢迎投递与三次元主题相关的原创文字与图片，题材包括手作器物、城市观察与人物故事。请将作品与简短介绍发送至页脚邮箱，我们会在七个工作日内回复。投稿默认允许三次元在保留署名前提下编辑发布。</div>
+      </div>
+      <div class="faq">
+        <button class="faq-q" aria-expanded="false">线下活动如何报名与退款？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a">活动报名在活动日历卡片中开放预约。活动开始前 48 小时可申请全额退款，48 小时内可转让名额但不再退款。如遇场地或天气原因取消，三次元将全额退款并另行通知。</div>
+      </div>
+      <div class="faq">
+        <button class="faq-q" aria-expanded="false">三次元会推荐商品或接广告吗？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a">三次元不参与商品导购与商业推广，器物记录中的品牌与价格仅作事实陈述，不构成推荐。若未来出现赞助内容，我们会放置明显的“合作”标识，并确保不影响记录的真实性。</div>
+      </div>
+      <div class="faq">
+        <button class="faq-q" aria-expanded="false">如何申请成为三次元合作手艺人？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a">我们更希望先成为朋友，再谈合作。你可以先参与一次线下沙龙或投稿一篇作品，编辑团队会在了解你的工作方式后进行沟通。三次元合作不收取任何费用，也不要求独家。</div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h3>三次元</h3>
+        <p style="font-size:.9rem;max-width:34ch">三次元是一个专注真实生活美学的品牌社区，记录器物、城市与人物，让具体的日常被看见。</p>
+      </div>
+      <div>
+        <h3>内容栏目</h3>
+        <ul>
+          <li><a href="#craft">器物手作</a></li>
+          <li><a href="#city">城市漫游</a></li>
+          <li><a href="#people">人物访谈</a></li>
+          <li><a href="#events">活动日历</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>了解三次元</h3>
+        <ul>
+          <li><a href="#story">品牌故事</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#subscribe">订阅周报</a></li>
+          <li><a href="mailto:hello@sanchuanyuan.example.com">投稿与联系</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系信息</h3>
+        <ul>
+          <li>邮箱：hello@sanchuanyuan.example.com</li>
+          <li>工作时间：周一至周五 10:00–18:00</li>
+          <li>地址：城中区漫游路 27 号</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 三次元 · 保留所有权利</span>
+      <span>真实生活，具体记录 · 内容更新于 2026/12/03</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var $ = function(s,c){return (c||document).querySelector(s);};
+  var $$ = function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s));};
+
+  /* Toast */
+  var toastTimer;
+  function toast(msg){
+    var t = $('#toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ t.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var menuToggle = $('#menuToggle'), navLinks = $('#navLinks');
+  menuToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  $$('#navLinks a').forEach(function(a){
+    a.addEventListener('click', function(){
+      navLinks.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+      $$('#navLinks a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* 搜索面板 + 前端过滤 */
+  var searchToggle = $('#searchToggle'), searchPanel = $('#searchPanel');
+  searchToggle.addEventListener('click', function(){
+    var open = searchPanel.classList.toggle('open');
+    searchToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    if(open){ $('#searchInput').focus(); }
+  });
+
+  var cards = $$('#craftGrid .card');
+  function applyFilter(cat, q){
+    q = (q||'').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (cat === 'all') || card.getAttribute('data-cat') === cat;
+      var text = (card.textContent + ' ' + (card.getAttribute('data-keywords')||'')).toLowerCase();
+      var qOk = !q || text.indexOf(q) > -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    $('#emptyNote').style.display = visible ? 'none' : 'block';
+  }
+
+  var currentCat = 'all';
+  $$('#filterBar .chip').forEach(function(chip){
+    chip.addEventListener('click', function(){
+      $$('#filterBar .chip').forEach(function(c){
+        c.classList.remove('active');
+        c.setAttribute('aria-selected','false');
+      });
+      chip.classList.add('active');
+      chip.setAttribute('aria-selected','true');
+      currentCat = chip.getAttribute('data-filter');
+      applyFilter(currentCat, $('#searchInput').value);
+    });
+  });
+
+  $('#searchForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var q = $('#searchInput').value.trim();
+    if(!q){
+      $('#searchHint').textContent = '请输入关键词，例如：陶杯、竹编、玻璃灯罩。';
+      return;
+    }
+    applyFilter(currentCat, q);
+    var visible = cards.filter(function(c){ return c.style.display !== 'none'; }).length;
+    $('#searchHint').textContent = visible
+      ? '已筛选出 ' + visible + ' 条与“' + q + '”相关的三次元记录。'
+      : '暂未找到与“' + q + '”相关的三次元记录，换个词试试。';
+    document.getElementById('craft').scrollIntoView({behavior:'smooth'});
+  });
+
+  /* 点赞 */
+  $$('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = $('.like-count', btn);
+      var n = parseInt(btn.getAttribute('data-likes'),10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        n--; toast('已取消点赞');
+      } else {
+        btn.classList.add('liked');
+        n++; toast('感谢你的点赞');
+      }
+      btn.setAttribute('data-likes', n);
+      countEl.textContent = n;
+    });
+  });
+
+  /* 收藏 */
+  $$('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var txt = $('.save-text', btn);
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        txt.textContent = '收藏';
+        toast('已取消收藏');
+      } else {
+        btn.classList.add('saved');
+        txt.textContent = '已收藏';
+        toast('已收藏到三次元清单');
+      }
+    });
+  });
+
+  /* 复制链接 */
+  $$('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var link = btn.getAttribute('data-copy');
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          toast('链接已复制');
+        }).catch(function(){
+          toast('复制失败，请手动复制');
+        });
+      } else {
+        toast('当前浏览器不支持自动复制');
+      }
+    });
+  });
+
+  /* 展开全文 */
+  $$('.more-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var box = document.getElementById(btn.getAttribute('data-more'));
+      var open = box.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.textContent = open ? '收起全文 ▴' : '展开全文 ▾';
+    });
+  });
+
+  /* FAQ 折叠 */
+  $$('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var ans = q.nextElementSibling;
+      var open = ans.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      if(open){
+        $$('.faq-q').forEach(function(other){
+          if(other !== q){
+            other.setAttribute('aria-expanded','false');
+            other.nextElementSibling.classList.remove('open');
+          }
+        });
+      }
+    });
+  });
+
+  /* 订阅表单 */
+  $('#subForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = $('#subEmail').value.trim();
+    if(!email || email.indexOf('@') < 1){
+      toast('请输入有效的邮箱地址');
+      return;
+    }
+    toast('订阅成功，下一封三次元周报见');
+    $('#subEmail').value = '';
+  });
+
+  /* 回到顶部 */
+  var backTop = $('#backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
